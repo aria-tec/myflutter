@@ -1,0 +1,6 @@
+/Users/arias/project/flutter/.devenv/bootstrap/bootstrapLib.nix
+/Users/arias/project/flutter/.devenv/bootstrap/default.nix
+/Users/arias/project/flutter/devenv.lock
+/Users/arias/project/flutter/devenv.nix
+/Users/arias/project/flutter/devenv.yaml
+/Users/arias/project/flutter/.env
